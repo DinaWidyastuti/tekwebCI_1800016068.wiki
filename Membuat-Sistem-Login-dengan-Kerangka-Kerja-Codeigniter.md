@@ -30,11 +30,11 @@
 
 * Install Package Myth-Auth
 
-https://github.com/DinaWidyastuti/tekwebCI_1800016068/blob/master/public/screenshot/17.png
+![](https://github.com/DinaWidyastuti/tekwebCI_1800016068/blob/master/public/screenshot/17.png)
 
 * Konfigurasi Package
 
-https://github.com/DinaWidyastuti/tekwebCI_1800016068/blob/master/public/screenshot/18.png
+![](https://github.com/DinaWidyastuti/tekwebCI_1800016068/blob/master/public/screenshot/18.png)
 
 ![](https://github.com/DinaWidyastuti/tekwebCI_1800016068/blob/master/public/screenshot/19.png)
 
